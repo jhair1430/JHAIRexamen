@@ -1,0 +1,8 @@
+flask
+ultralytics
+opencv-python
+numpy
+scikit-learn
+mysql-connector-python
+pillow
+scipy

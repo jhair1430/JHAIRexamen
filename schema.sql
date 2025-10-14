@@ -1,0 +1,1 @@
+CREATE TABLE detecciones (id INT AUTO_INCREMENT PRIMARY KEY, objeto VARCHAR(64), forma ENUM('rectangulo','cuadrado','circulo'), color VARCHAR(32), fecha_hora DATETIME, imagen_url VARCHAR(255));
